@@ -1,0 +1,14 @@
+# Pet faces dataset
+# Adjust paths if you move the dataset
+
+# You already have absolute-style paths in train.txt,
+# so we can just point directly to the list files:
+train: ../pet_faces/train.txt
+val: ../pet_faces/val.txt
+test: ../pet_faces/test.txt  # optional, used by test.py
+
+# number of classes
+nc: 2
+
+# class names
+names: ['cat','dog']
